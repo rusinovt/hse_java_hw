@@ -45,3 +45,5 @@ public class ParallelSum {
         System.out.printf("Отношение времени: %.2f%n", (double) singleTime / parallelTime);
     }
 }
+// Один поток: 208,232 мс, 20 потоков: 46,281 мс.
+// Ускорение в 4,5 раза.
