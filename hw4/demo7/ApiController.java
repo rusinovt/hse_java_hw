@@ -1,5 +1,4 @@
 package demo7;
-
 import org.springframework.security.core.Authentication;
 import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
 import org.springframework.security.oauth2.jwt.JwsHeader;
@@ -9,7 +8,6 @@ import org.springframework.security.oauth2.jwt.JwtEncoderParameters;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
-
 import java.time.Instant;
 import java.util.Map;
 
@@ -39,3 +37,4 @@ public class ApiController {
         return "Hello, " + authentication.getName();
     }
 }
+// 401 получен на 90-й секунде. Spring Security допускает погрешность времени в 60 секунд.
